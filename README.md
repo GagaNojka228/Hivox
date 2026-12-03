@@ -2,7 +2,7 @@
 
 <img src="assets/hivox-logo.svg" alt="Hivox Proxy Logo" width="112" />
 
-# Hivox Proxy
+# Hivox
 
 **Современный кроссплатформенный Proxy-клиент для Windows и Android**  
 Встроенные ядра **Xray-core** и **sing-box**, режимы **Proxy** и **TUN**, интерфейс в стиле **Material 3**.
