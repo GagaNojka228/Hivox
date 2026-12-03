@@ -1,18 +1,19 @@
 <div align="center">
 
-<img src="assets/hivox-logo.svg" alt="Hivox VPN Logo" width="112" />
+<img src="assets/hivox-logo.svg" alt="Hivox Proxy Logo" width="112" />
 
-# Hivox VPN
+# Hivox Proxy
 
-**Современный кроссплатформенный VPN-клиент для Windows и Android**  
+**Современный кроссплатформенный Proxy-клиент для Windows и Android**  
 Встроенные ядра **Xray-core** и **sing-box**, режимы **Proxy** и **TUN**, интерфейс в стиле **Material 3**.
 
 [![Latest Release](https://img.shields.io/github/v/release/GagaNojka228/Hivox?style=for-the-badge&color=6750A4&label=Release)](https://github.com/GagaNojka228/Hivox/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/GagaNojka228/Hivox/total?style=for-the-badge&color=006A6A&label=Downloads)](https://github.com/GagaNojka228/Hivox/releases)
 [![Windows x64](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#скачать-v212)
 [![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=black)](#скачать-v212)
+[![Поддержать проект](https://img.shields.io/badge/Поддержать-DonateX-FF5E5B?style=for-the-badge)](https://donatex.gg/donate/gaganojka228)
 
-[Интерфейс](#-интерфейс) · [Скачать](#-скачать-v212) · [Возможности](#-возможности) · [Протоколы](#-поддерживаемые-протоколы) · [Быстрый старт](#-быстрый-старт) · [SHA-256](#-проверка-целостности-sha-256)
+[Интерфейс](#-интерфейс) · [Скачать](#-скачать-v212) · [Возможности](#-возможности) · [Протоколы](#-поддерживаемые-протоколы) · [Быстрый старт](#-быстрый-старт) · [SHA-256](#-проверка-целостности-sha-256) · [Поддержать](#-поддержать-проект)
 
 </div>
 
@@ -22,7 +23,7 @@
 
 | Подключено (телеметрия и график скорости) | Главный экран (список серверов) |
 | :---: | :---: |
-| [![Hivox VPN — Подключено](assets/hivox-windows-connected.png)](assets/hivox-windows-connected.png) | [![Hivox VPN — Главный экран](assets/hivox-windows-main.png)](assets/hivox-windows-main.png) |
+| [![Hivox Proxy — Подключено](assets/hivox-windows-connected.png)](assets/hivox-windows-connected.png) | [![Hivox Proxy — Главный экран](assets/hivox-windows-main.png)](assets/hivox-windows-main.png) |
 
 ---
 
@@ -73,7 +74,7 @@
 ### Android
 1. Скачайте **`Hivox-v2.1.2-android.apk`** на телефон и разрешите установку из браузера / файлового менеджера.
 2. Откройте **Hivox**, добавьте подписку или конфигурацию.
-3. Нажмите кнопку подключения и подтвердите создание VPN-профиля в системе Android.
+3. Нажмите кнопку подключения и подтвердите создание сетевого профиля в системе Android.
 
 ---
 
@@ -96,3 +97,13 @@ Get-FileHash .\Hivox-Setup-v2.1.2-win-x64.exe -Algorithm SHA256
 ```
 
 </details>
+
+---
+
+## ❤️ Поддержать проект
+
+Если **Hivox Proxy** оказался полезен, вы можете поддержать разработку и дальнейшие обновления:
+
+[![Поддержать на DonateX](https://img.shields.io/badge/Поддержать%20проект-DonateX-FF5E5B?style=for-the-badge)](https://donatex.gg/donate/gaganojka228)
+
+👉 https://donatex.gg/donate/gaganojka228
