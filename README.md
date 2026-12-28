@@ -9,11 +9,11 @@ Built-in **Xray-core** and **sing-box** cores, **Proxy** and **TUN** modes, and 
 
 [![Latest Release](https://img.shields.io/github/v/release/GagaNojka228/Hivox?style=for-the-badge&color=6750A4&label=Release)](https://github.com/GagaNojka228/Hivox/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/GagaNojka228/Hivox/total?style=for-the-badge&color=006A6A&label=Downloads)](https://github.com/GagaNojka228/Hivox/releases)
-[![Windows x64](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#download-v214)
-[![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=black)](#download-v214)
+[![Windows x64](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#download-v215)
+[![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=black)](#download-v215)
 [![Support the Project](https://img.shields.io/badge/Support-DonateX-FF5E5B?style=for-the-badge)](https://donatex.gg/donate/gaganojka228)
 
-[Interface](#-interface) · [Download](#-download-v214) · [Features](#-features) · [Protocols](#-supported-protocols) · [Quick Start](#-quick-start) · [SHA-256](#-integrity-verification-sha-256) · [Support](#-support-the-project)
+[Interface](#-interface) · [Download](#-download-v215) · [Features](#-features) · [Protocols](#-supported-protocols) · [Quick Start](#-quick-start) · [SHA-256](#-integrity-verification-sha-256) · [Support](#-support-the-project)
 
 </div>
 
@@ -27,16 +27,16 @@ Built-in **Xray-core** and **sing-box** cores, **Proxy** and **TUN** modes, and 
 
 ---
 
-## 📦 Download (v2.1.4)
+## 📦 Download (v2.1.5)
 
 The latest builds are available on the [Releases](https://github.com/GagaNojka228/Hivox/releases/latest) page.
 
 | Platform | File | Description | Size | Download |
 | :--- | :--- | :--- | :---: | :---: |
-| **Windows 10/11 (x64)** | `Hivox-Setup-v2.1.4-win-x64.exe` | Installer (all-in-one, recommended) | ~158.8 MB | [Download EXE](https://github.com/GagaNojka228/Hivox/releases/download/v2.1.4/Hivox-Setup-v2.1.4-win-x64.exe) |
-| **Windows 10/11 (x64)** | `Hivox-Portable-v2.1.4-win-x64.zip` | Portable version (no install required) | ~99.9 MB | [Download ZIP](https://github.com/GagaNojka228/Hivox/releases/download/v2.1.4/Hivox-Portable-v2.1.4-win-x64.zip) |
-| **Android (arm64-v8a)** | `Hivox-v2.1.4-android.apk` | Smartphone installer package | ~41.7 MB | [Download APK](https://github.com/GagaNojka228/Hivox/releases/download/v2.1.4/Hivox-v2.1.4-android.apk) |
-| **Checksums** | `SHA256SUMS.txt` | File integrity checksums | ~288 B | [Download TXT](https://github.com/GagaNojka228/Hivox/releases/download/v2.1.4/SHA256SUMS.txt) |
+| **Windows 10/11 (x64)** | `Hivox-Setup-v2.1.5-win-x64.exe` | Installer (all-in-one, recommended) | ~70.9 MB | [Download EXE](https://github.com/GagaNojka228/Hivox/releases/download/v2.1.5/Hivox-Setup-v2.1.5-win-x64.exe) |
+| **Windows 10/11 (x64)** | `Hivox-Portable-v2.1.5-win-x64.zip` | Portable version (no install required) | ~100.0 MB | [Download ZIP](https://github.com/GagaNojka228/Hivox/releases/download/v2.1.5/Hivox-Portable-v2.1.5-win-x64.zip) |
+| **Android (arm64-v8a)** | `Hivox-v2.1.5-android.apk` | Smartphone installer package | ~43.0 MB | [Download APK](https://github.com/GagaNojka228/Hivox/releases/download/v2.1.5/Hivox-v2.1.5-android.apk) |
+| **Checksums** | `SHA256SUMS.txt` | File integrity checksums | ~288 B | [Download TXT](https://github.com/GagaNojka228/Hivox/releases/download/v2.1.5/SHA256SUMS.txt) |
 
 ---
 
@@ -67,12 +67,12 @@ The latest builds are available on the [Releases](https://github.com/GagaNojka22
 ## 🚀 Quick Start
 
 ### Windows (x64)
-1. Download **`Hivox-Setup-v2.1.4-win-x64.exe`** and run the installer (or extract **`Hivox-Portable-v2.1.4-win-x64.zip`** to any folder and launch `Hivox.exe`).
+1. Download **`Hivox-Setup-v2.1.5-win-x64.exe`** and run the installer (or extract **`Hivox-Portable-v2.1.5-win-x64.zip`** to any folder and launch `Hivox.exe`).
 2. Click **`+`** to add a subscription URL or an individual server configuration.
 3. Select a server from the list and press the connect button.
 
 ### Android
-1. Download **`Hivox-v2.1.4-android.apk`** to your device and allow installation from your browser or file manager.
+1. Download **`Hivox-v2.1.5-android.apk`** to your device and allow installation from your browser or file manager.
 2. Open **Hivox**, then add a subscription or server configuration.
 3. Press the connect button and confirm creating the network profile in Android.
 
@@ -84,16 +84,16 @@ SHA-256 checksums for every release are published in `SHA256SUMS.txt` on the [Re
 
 **Verify in Windows PowerShell:**
 ```powershell
-Get-FileHash .\Hivox-Setup-v2.1.4-win-x64.exe -Algorithm SHA256
+Get-FileHash .\Hivox-Setup-v2.1.5-win-x64.exe -Algorithm SHA256
 ```
 
 <details>
-<summary>Show SHA-256 for v2.1.4</summary>
+<summary>Show SHA-256 for v2.1.5</summary>
 
 ```text
-7e18d8069a2248d62c3396ac708f6b123d303d12382e2c13370cb698ce0b1411  Hivox-Portable-v2.1.4-win-x64.zip
-bf4dbdc51af2cfbe476272b3bc37e17ddd1d0f58d41a5b592b84c5dcfe3185a2  Hivox-Setup-v2.1.4-win-x64.exe
-e48f5c2dd446d9cc1bb8623da21b912171581b815f9a5b18377a6cb179aad2b2  Hivox-v2.1.4-android.apk
+32ceb6763eb3562e256d2a02c13ce30c8bca83eb640dc781f6e2f1fa1c92a058  Hivox-Portable-v2.1.5-win-x64.zip
+2e6b36663b37674d1bebe0c859af468403aa2b9863b33df4cf68a0ad9da57d1c  Hivox-Setup-v2.1.5-win-x64.exe
+ff467cea4962ed4cbfa6314ab10c2edeccc6e81ee45c82da911c90b90792b0d2  Hivox-v2.1.5-android.apk
 ```
 
 </details>
